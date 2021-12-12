@@ -4,7 +4,7 @@
 
 # Scoreboard
 
-## [NUI.​Scoreboard​.​groups​](url)
+## [NUI.​Scoreboard​.​groups​](NUI.​Scoreboard​.​groups​)
 Настройка названий групп пользователя
 
 ## [NUI.​Scoreboard​.​adminprefix​](url)
