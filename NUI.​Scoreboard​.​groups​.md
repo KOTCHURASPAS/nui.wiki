@@ -21,5 +21,5 @@
 ['group'] = { -- Название группы в вашем админ-моде
     name = 'Отображемое имя', -- сюда пишем, как хотим отображать группу выше
     color = Color(255, 255, 255), -- Цвет тексла
-    icon = Material('icon16/user.png', 'smooth')
+    icon = Material('icon16/user.png', 'smooth') -- Здесь иконка
 }, 
