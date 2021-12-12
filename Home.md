@@ -1,1 +1,5 @@
-Welcome to the nui wiki!
+Добро пожаловать в описание настройки UI. 
+
+Приступим. 
+
+# Scoreboard
